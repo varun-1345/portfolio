@@ -18,7 +18,7 @@ export const about = {
   stats: [
     { value: '8-figure', label: 'Rebate program governed' },
     { value: '~90%', label: 'Faster project matching' },
-    { value: '500', label: 'Person org operating rhythm' },
+    { value: '100s', label: 'Googlers in the operating cadence I ran' },
     { value: '0→1', label: 'Internal AI tool shipped' },
   ],
 };
@@ -42,9 +42,9 @@ export const projects: Project[] = [
     kicker: 'Google Cloud India · 0→1',
     metric: '~90%',
     metricLabel: 'faster project matching',
-    summary: 'RAG-based tool that matches 40+ apprentices to projects, built 0→1 on Cloud Run.',
+    summary: 'RAG-based tool that matches dozens of apprentices to projects, built 0→1 on Cloud Run.',
     description:
-      'A RAG-based AI staffing tool that matches 40+ apprentices to projects using live skill and evaluation data. Defined the MVP scope and led the 0→1 build on Cloud Run, Python, and Apps Script.',
+      'A RAG-based AI staffing tool that matches dozens of apprentices to projects using live skill and evaluation data. Defined the MVP scope and led the 0→1 build on Cloud Run, Python, and Apps Script.',
     impact: [
       'Matching turnaround cut ~90%: 2–3 days to 1–2 hours',
       'Adopted across ~20 Google Cloud India managers',
@@ -72,7 +72,7 @@ export const projects: Project[] = [
   },
   {
     title: 'All-Teams Recognition Program',
-    kicker: 'Operating Rhythm · ~500 attendees',
+    kicker: 'Operating Rhythm · hundreds of attendees',
     metric: '+30%',
     metricLabel: 'participation',
     summary: 'Redesigned nomination workflows across six regional All-Teams.',
@@ -112,15 +112,15 @@ export const experience: Experience[] = [
   {
     company: 'Google',
     role: 'Project Management Apprentice',
-    summary: 'Rebate governance for the largest enterprise account, a 0→1 AI staffing tool, and the operating cadence for a 500-person org.',
+    summary: 'Rebate governance for the largest enterprise account, a 0→1 AI staffing tool, and the operating cadence for an organization of hundreds.',
     team: 'Google Cloud Strategy & Operations',
     location: 'Gurgaon, India',
     period: 'Apr 2025 – Mar 2026',
     bullets: [
       'Commercial governance: owned quarterly rebate governance for Google Cloud India’s largest enterprise account (multi-million-dollar annual value across multiple billing accounts), achieving 100% on-time execution over 4 consecutive cycles by standardizing workflows across Finance and Order Management.',
-      '0→1 product & technical delivery: defined MVP scope and led the build of a RAG-based AI staffing tool (Cloud Run, Python, Apps Script) integrating live evaluation data for 40+ apprentices; cut matching turnaround ~90% (2–3 days to 1–2 hours) and drove adoption across ~20 managers.',
+      '0→1 product & technical delivery: defined MVP scope and led the build of a RAG-based AI staffing tool (Cloud Run, Python, Apps Script) integrating live evaluation data for dozens of apprentices; cut matching turnaround ~90% (2–3 days to 1–2 hours) and drove adoption across ~20 managers.',
       'Cross-functional program execution: program-managed a market-access immersion program for 16 startups, owning end-to-end scheduling, speaker coordination, and stakeholder logistics.',
-      'Operating cadence: ran recognition programs for 6 regional All-Teams (~500 attendees), redesigning nomination workflows to boost participation by 30%.',
+      'Operating cadence: ran recognition programs for 6 regional All-Teams (hundreds of attendees), redesigning nomination workflows to boost participation by 30%.',
     ],
   },
   {
@@ -175,7 +175,7 @@ export const skills: { group: string; icon: string; items: string[] }[] = [
   {
     group: 'Platforms & Tools',
     icon: 'terminal',
-    items: ['Google Cloud (Cloud Run, Vertex AI)', 'Gemini Enterprise', 'Jetski', 'Vector (CRM)', 'Git'],
+    items: ['Google Cloud (Cloud Run, Vertex AI)', 'Enterprise GenAI (Gemini)', 'Agentic AI workflows / developer copilots', 'Enterprise CRM (Salesforce)', 'Git'],
   },
 ];
 
