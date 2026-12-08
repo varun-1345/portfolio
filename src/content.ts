@@ -6,7 +6,7 @@ export const profile = {
   tagline:
     'Project Manager with ~2 years leading end-to-end Google Cloud go-to-market operations and enterprise IT initiatives. I own governance for high-stakes programs, build 0→1 internal tools, and run the operating cadences that keep large teams moving.',
   location: 'Hyderabad, India',
-  email: 'nampallyvarunvarma@gmail.com',
+  email: 'reachvarunnampally@gmail.com',
   linkedin: 'https://www.linkedin.com/in/varunnampally/',
   resume: 'https://drive.google.com/file/d/1VCLXU12tfEf8Y_y85kA-2AfYmn2-KZev/view',
 };
