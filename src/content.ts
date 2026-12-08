@@ -150,33 +150,32 @@ export const experience: Experience[] = [
 
 export const skills: { group: string; icon: string; items: string[] }[] = [
   {
-    group: 'Program Management',
+    group: 'Program & GTM Operations',
     icon: 'account_tree',
     items: [
-      'End-to-end delivery',
-      'Scope & schedule management',
-      'Cross-functional stakeholder management',
-      'Executive stakeholder management',
-      'Operating cadences',
+      'Scope & schedule planning',
+      'Executive & cross-functional stakeholder management',
+      'Operating cadences & business reviews',
       'SLA & risk tracking',
+      'Dependency management',
       'Process re-engineering',
-      'Agile / Scrum',
+      'Iterative / MVP delivery',
     ],
   },
   {
-    group: 'Product & Technical',
+    group: 'Product & Strategy',
+    icon: 'insights',
+    items: ['Requirements definition', 'Product roadmapping', 'KPI & data analysis (Google Sheets)'],
+  },
+  {
+    group: 'Technical Languages',
+    icon: 'code',
+    items: ['Python', 'Java', 'HTML', 'CSS', 'JavaScript'],
+  },
+  {
+    group: 'Platforms & Tools',
     icon: 'terminal',
-    items: [
-      'Requirements definition',
-      'KPI tracking',
-      'Google Cloud Platform',
-      'Cloud Run',
-      'Vertex AI',
-      'Python',
-      'Apps Script',
-      'Git',
-      'Google Sheets',
-    ],
+    items: ['Google Cloud (Cloud Run, Vertex AI)', 'Gemini Enterprise', 'Jetski', 'Vector (CRM)', 'Git'],
   },
 ];
 
