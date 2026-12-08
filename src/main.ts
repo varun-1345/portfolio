@@ -45,7 +45,7 @@ function render() {
         <div class="availability reveal"><span class="availability__dot"></span>Available for work</div>
         <p class="hero__tagline reveal" style="--delay:80ms">
           Project Manager with<br />
-          ~2 years across Google Cloud &amp; enterprise IT,<br />
+          ~2 years of experience across Google Cloud &amp; enterprise IT,<br />
           <span class="muted">turning complex operations<br />into systems that ship.</span>
         </p>
         <div class="theme-switch reveal" style="--delay:160ms" role="radiogroup" aria-label="Theme">
