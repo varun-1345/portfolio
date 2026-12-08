@@ -8,7 +8,7 @@ export const profile = {
   location: 'Hyderabad, India',
   email: 'reachvarunnampally@gmail.com',
   linkedin: 'https://www.linkedin.com/in/varunnampally/',
-  resume: 'https://drive.google.com/file/d/1VCLXU12tfEf8Y_y85kA-2AfYmn2-KZev/view',
+  resume: 'https://drive.google.com/file/d/1I1l-A-ftIk7fi9L4FgXN_02OpQj6Ef1a/view',
 };
 
 export const about = {
